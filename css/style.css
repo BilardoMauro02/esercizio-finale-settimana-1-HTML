@@ -1,25 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+.young-serif-regular{
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
 body{
     background: linear-gradient(to right, #f5f7fa, #c3cfe2);
 }
+
 header{
     display: grid;
     grid-template-columns: 1fr 3fr;
     background-color: rgba(100, 149, 237, 0.3);
     padding-block: 1%;
-    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.093);
 }
 
-ul{
+header ul{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     list-style-type: none;
-    margin-right: 25%;
+    margin-right: 25vw;
 }
 
 li{
@@ -28,13 +36,73 @@ li{
     align-content: center;
     margin-inline: 5%;
     text-align: center;
+    text-size-adjust: auto;
 }
 
 li:hover{
     background-color: rgba(200, 200, 200, 0.3);
     cursor: pointer;
 }
+
 a{
     text-decoration: none;
     color: #333;
+}
+
+#aboutMe{
+    display: grid;
+    text-align: center;
+    justify-items: center;
+    background-color: rgba(240, 255, 255, 0.378);
+    border: solid #e6f2ff;
+    border-radius: 5vh;
+    margin: 20px
+}
+
+#aboutMe h2,h3{
+    margin-top: 5px;
+}
+
+#hobby{
+    display: grid;
+    text-align: center;
+}
+
+#project{
+    display: grid;
+    text-align: center;
+    background-color: rgba(240, 255, 255, 0.378);
+    border: solid #e6f2ff;
+    border-radius: 5vh;
+}
+
+.skills{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.container{
+    border-radius: 5vh;
+    border-style: groove;
+    background: linear-gradient(to right, #c6cedb, #2471ec);
+    margin-inline: 3vw;
+}
+
+.mainContainer{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+}
+
+aside{
+    border-radius: 5vh;
+    border: solid #2471ec;
+    padding-block: 5%;
+    text-align: center;
+    margin-left: 2%;
+}
+
+aside ul,li{
+    margin-top: 4%;
+    align-content: center;
+    list-style-type: none;
 }

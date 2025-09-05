@@ -12,7 +12,7 @@
 }
 
 body{
-    background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+    background: linear-gradient(to right, #adb1b6, #6e98db);
 }
 
 header{
@@ -56,7 +56,7 @@ a{
     background-color: rgba(240, 255, 255, 0.378);
     border: solid #e6f2ff;
     border-radius: 5vh;
-    margin: 20px
+    margin: 20px;
 }
 
 #aboutMe h2,h3{
@@ -95,7 +95,7 @@ a{
 
 aside{
     border-radius: 5vh;
-    border: solid #2471ec;
+    border: solid #e6f2ff;
     padding-block: 5%;
     text-align: center;
     margin-left: 2%;
